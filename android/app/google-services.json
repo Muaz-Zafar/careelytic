@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "123202000472",
+    "project_id": "careerlytics31056",
+    "storage_bucket": "careerlytics31056.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123202000472:android:e8f7554276d274edb2dc2d",
+        "android_client_info": {
+          "package_name": "com.example.careerlytic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4NNqXZ-XcIwhG8OJ4eTDX2d9-kzkapGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123202000472:android:40b408bf18bbc22fb2dc2d",
+        "android_client_info": {
+          "package_name": "com.example.careerlytics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4NNqXZ-XcIwhG8OJ4eTDX2d9-kzkapGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
